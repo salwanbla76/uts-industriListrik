@@ -32,7 +32,7 @@ jobs:
 
       - name: Run ETL Script
         run: |
-          python industriEnergi.py
+          python industrienergi.py
 
       - name: Save Database to Repository
         run: |
