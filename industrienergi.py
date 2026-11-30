@@ -326,7 +326,9 @@ koneksi.commit()
 
 print("Data fakta negara tahun berhasil dimasukkan!")
 
+
 # 12. MENAMPILKAN HASIL SELURUH TABEL
+
 daftar_tabel = [
     "dimensi_negara",
     "dimensi_tahun",
@@ -353,7 +355,7 @@ for tabel in daftar_tabel:
     )
 
     print("Jumlah data:")
-    display(jumlah)
+    print(jumlah.to_string(index=False))
 
 print("\nDATABASE BERHASIL DIBUAT!")
 print("Lokasi:", nama_database)
@@ -361,7 +363,5 @@ print("Lokasi:", nama_database)
 # 13. MENUTUP KONEKSI
 koneksi.close()
 
-# 14. MENGUNDUH DATABASE
-from google.colab import files
+print("\nETL SELESAI!")
 
-files.download(nama_database)
