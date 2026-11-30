@@ -345,7 +345,7 @@ for tabel in daftar_tabel:
         koneksi
     )
 
-    display(hasil)
+    print(hasil.to_string(index=False))
 
     jumlah = pd.read_sql_query(
         f"SELECT COUNT(*) AS jumlah_data FROM {tabel}",
